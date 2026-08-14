@@ -124,7 +124,7 @@ cd Simon-Says-Game
 
 📸 Project Preview
 
-"Simon Says Game Screenshot" (./Screenshot.png)
+![Simon Says Game Screenshot] (./Screenshot.png)
 
 🔮 Future Improvements
 
